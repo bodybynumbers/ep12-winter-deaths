@@ -1,0 +1,825 @@
+{
+ "winters": {
+  "2019": {
+   "all": {
+    "winter": 8219.4,
+    "summer": 7344.5,
+    "pct": 11.9,
+    "extra": 78748,
+    "beats_both": true
+   },
+   "heart": {
+    "winter": 1934.7,
+    "summer": 1673.2,
+    "pct": 15.6,
+    "extra": 23537,
+    "beats_both": true
+   },
+   "cancer": {
+    "winter": 1671.6,
+    "summer": 1619.5,
+    "pct": 3.2,
+    "extra": 4697,
+    "beats_both": true
+   },
+   "flu_pneu": {
+    "winter": 175.1,
+    "summer": 102.3,
+    "pct": 71.2,
+    "extra": 6555,
+    "beats_both": true
+   },
+   "lung": {
+    "winter": 479.2,
+    "summer": 385.5,
+    "pct": 24.3,
+    "extra": 8430,
+    "beats_both": true
+   },
+   "stroke": {
+    "winter": 429.8,
+    "summer": 380.3,
+    "pct": 13.0,
+    "extra": 4452,
+    "beats_both": true
+   },
+   "alzheimer": {
+    "winter": 355.7,
+    "summer": 301.4,
+    "pct": 18.0,
+    "extra": 4885,
+    "beats_both": true
+   },
+   "diabetes": {
+    "winter": 259.6,
+    "summer": 217.9,
+    "pct": 19.1,
+    "extra": 3754,
+    "beats_both": true
+   },
+   "kidney": {
+    "winter": 151.7,
+    "summer": 130.5,
+    "pct": 16.3,
+    "extra": 1911,
+    "beats_both": true
+   },
+   "sepsis": {
+    "winter": 116.2,
+    "summer": 98.0,
+    "pct": 18.5,
+    "extra": 1634,
+    "beats_both": true
+   },
+   "accidents": {
+    "winter": 452.6,
+    "summer": 478.9,
+    "pct": -5.5,
+    "extra": -2366,
+    "beats_both": false
+   },
+   "suicide": {
+    "winter": 123.4,
+    "summer": 138.4,
+    "pct": -10.8,
+    "extra": -1345,
+    "beats_both": false
+   },
+   "covid": {
+    "winter": 0.0,
+    "summer": 0.0,
+    "pct": null,
+    "extra": 0,
+    "beats_both": false
+   }
+  },
+  "2020": {
+   "all": {
+    "winter": 8400.7,
+    "summer": 8081.8,
+    "pct": 3.9,
+    "extra": 29027,
+    "beats_both": false
+   },
+   "heart": {
+    "winter": 1945.9,
+    "summer": 1750.6,
+    "pct": 11.2,
+    "extra": 17767,
+    "beats_both": true
+   },
+   "cancer": {
+    "winter": 1671.7,
+    "summer": 1624.0,
+    "pct": 2.9,
+    "extra": 4338,
+    "beats_both": true
+   },
+   "flu_pneu": {
+    "winter": 192.7,
+    "summer": 103.2,
+    "pct": 86.7,
+    "extra": 8143,
+    "beats_both": true
+   },
+   "lung": {
+    "winter": 484.4,
+    "summer": 379.2,
+    "pct": 27.7,
+    "extra": 9567,
+    "beats_both": true
+   },
+   "stroke": {
+    "winter": 445.5,
+    "summer": 400.1,
+    "pct": 11.3,
+    "extra": 4130,
+    "beats_both": true
+   },
+   "alzheimer": {
+    "winter": 363.4,
+    "summer": 326.7,
+    "pct": 11.2,
+    "extra": 3337,
+    "beats_both": true
+   },
+   "diabetes": {
+    "winter": 264.5,
+    "summer": 244.3,
+    "pct": 8.2,
+    "extra": 1834,
+    "beats_both": false
+   },
+   "kidney": {
+    "winter": 154.5,
+    "summer": 133.5,
+    "pct": 15.7,
+    "extra": 1908,
+    "beats_both": true
+   },
+   "sepsis": {
+    "winter": 116.3,
+    "summer": 98.9,
+    "pct": 17.6,
+    "extra": 1582,
+    "beats_both": true
+   },
+   "accidents": {
+    "winter": 488.5,
+    "summer": 542.1,
+    "pct": -9.9,
+    "extra": -4883,
+    "beats_both": false
+   },
+   "suicide": {
+    "winter": 125.1,
+    "summer": 133.7,
+    "pct": -6.4,
+    "extra": -782,
+    "beats_both": false
+   },
+   "covid": {
+    "winter": 0.2,
+    "summer": 385.2,
+    "pct": -100.0,
+    "extra": -35039,
+    "beats_both": false
+   }
+  },
+  "2021": {
+   "all": {
+    "winter": 11350.0,
+    "summer": 8752.1,
+    "pct": 29.7,
+    "extra": 233807,
+    "beats_both": true
+   },
+   "heart": {
+    "winter": 2072.8,
+    "summer": 1814.7,
+    "pct": 14.2,
+    "extra": 23230,
+    "beats_both": true
+   },
+   "cancer": {
+    "winter": 1660.1,
+    "summer": 1643.0,
+    "pct": 1.0,
+    "extra": 1538,
+    "beats_both": true
+   },
+   "flu_pneu": {
+    "winter": 132.1,
+    "summer": 103.0,
+    "pct": 28.3,
+    "extra": 2622,
+    "beats_both": true
+   },
+   "lung": {
+    "winter": 407.2,
+    "summer": 376.1,
+    "pct": 8.3,
+    "extra": 2800,
+    "beats_both": true
+   },
+   "stroke": {
+    "winter": 483.1,
+    "summer": 419.4,
+    "pct": 15.2,
+    "extra": 5732,
+    "beats_both": true
+   },
+   "alzheimer": {
+    "winter": 399.4,
+    "summer": 323.4,
+    "pct": 23.5,
+    "extra": 6836,
+    "beats_both": true
+   },
+   "diabetes": {
+    "winter": 322.5,
+    "summer": 265.5,
+    "pct": 21.5,
+    "extra": 5128,
+    "beats_both": true
+   },
+   "kidney": {
+    "winter": 159.5,
+    "summer": 137.5,
+    "pct": 15.9,
+    "extra": 1974,
+    "beats_both": true
+   },
+   "sepsis": {
+    "winter": 120.3,
+    "summer": 105.3,
+    "pct": 14.2,
+    "extra": 1347,
+    "beats_both": true
+   },
+   "accidents": {
+    "winter": 577.5,
+    "summer": 617.4,
+    "pct": -6.5,
+    "extra": -3591,
+    "beats_both": false
+   },
+   "suicide": {
+    "winter": 122.4,
+    "summer": 134.3,
+    "pct": -8.9,
+    "extra": -1071,
+    "beats_both": false
+   },
+   "covid": {
+    "winter": 2537.7,
+    "summer": 719.9,
+    "pct": 252.5,
+    "extra": 163603,
+    "beats_both": true
+   }
+  },
+  "2022": {
+   "all": {
+    "winter": 10878.4,
+    "summer": 8545.6,
+    "pct": 27.3,
+    "extra": 209950,
+    "beats_both": true
+   },
+   "heart": {
+    "winter": 2156.8,
+    "summer": 1811.8,
+    "pct": 19.0,
+    "extra": 31051,
+    "beats_both": true
+   },
+   "cancer": {
+    "winter": 1687.9,
+    "summer": 1654.6,
+    "pct": 2.0,
+    "extra": 2997,
+    "beats_both": true
+   },
+   "flu_pneu": {
+    "winter": 146.5,
+    "summer": 100.3,
+    "pct": 46.0,
+    "extra": 4154,
+    "beats_both": true
+   },
+   "lung": {
+    "winter": 443.9,
+    "summer": 374.8,
+    "pct": 18.4,
+    "extra": 6216,
+    "beats_both": true
+   },
+   "stroke": {
+    "winter": 500.3,
+    "summer": 423.6,
+    "pct": 18.1,
+    "extra": 6910,
+    "beats_both": true
+   },
+   "alzheimer": {
+    "winter": 378.7,
+    "summer": 301.4,
+    "pct": 25.7,
+    "extra": 6959,
+    "beats_both": true
+   },
+   "diabetes": {
+    "winter": 322.7,
+    "summer": 258.9,
+    "pct": 24.7,
+    "extra": 5745,
+    "beats_both": true
+   },
+   "kidney": {
+    "winter": 176.7,
+    "summer": 143.2,
+    "pct": 23.4,
+    "extra": 3018,
+    "beats_both": true
+   },
+   "sepsis": {
+    "winter": 124.4,
+    "summer": 108.3,
+    "pct": 14.9,
+    "extra": 1451,
+    "beats_both": true
+   },
+   "accidents": {
+    "winter": 618.9,
+    "summer": 637.2,
+    "pct": -2.9,
+    "extra": -1640,
+    "beats_both": false
+   },
+   "suicide": {
+    "winter": 131.7,
+    "summer": 138.7,
+    "pct": -5.1,
+    "extra": -631,
+    "beats_both": false
+   },
+   "covid": {
+    "winter": 1719.8,
+    "summer": 467.7,
+    "pct": 267.7,
+    "extra": 112686,
+    "beats_both": true
+   }
+  },
+  "2023": {
+   "all": {
+    "winter": 9308.9,
+    "summer": 8176.4,
+    "pct": 13.9,
+    "extra": 101927,
+    "beats_both": true
+   },
+   "heart": {
+    "winter": 2059.5,
+    "summer": 1781.1,
+    "pct": 15.6,
+    "extra": 25056,
+    "beats_both": true
+   },
+   "cancer": {
+    "winter": 1703.0,
+    "summer": 1659.1,
+    "pct": 2.6,
+    "extra": 3944,
+    "beats_both": true
+   },
+   "flu_pneu": {
+    "winter": 196.5,
+    "summer": 98.0,
+    "pct": 100.5,
+    "extra": 8865,
+    "beats_both": true
+   },
+   "lung": {
+    "winter": 462.4,
+    "summer": 365.5,
+    "pct": 26.5,
+    "extra": 8728,
+    "beats_both": true
+   },
+   "stroke": {
+    "winter": 475.2,
+    "summer": 422.2,
+    "pct": 12.6,
+    "extra": 4774,
+    "beats_both": true
+   },
+   "alzheimer": {
+    "winter": 352.4,
+    "summer": 294.7,
+    "pct": 19.6,
+    "extra": 5192,
+    "beats_both": true
+   },
+   "diabetes": {
+    "winter": 294.7,
+    "summer": 247.7,
+    "pct": 19.0,
+    "extra": 4228,
+    "beats_both": true
+   },
+   "kidney": {
+    "winter": 166.3,
+    "summer": 143.9,
+    "pct": 15.5,
+    "extra": 2013,
+    "beats_both": true
+   },
+   "sepsis": {
+    "winter": 128.1,
+    "summer": 107.4,
+    "pct": 19.2,
+    "extra": 1860,
+    "beats_both": true
+   },
+   "accidents": {
+    "winter": 626.4,
+    "summer": 634.5,
+    "pct": -1.3,
+    "extra": -729,
+    "beats_both": false
+   },
+   "suicide": {
+    "winter": 133.3,
+    "summer": 140.7,
+    "pct": -5.2,
+    "extra": -659,
+    "beats_both": false
+   },
+   "covid": {
+    "winter": 284.0,
+    "summer": 164.3,
+    "pct": 72.9,
+    "extra": 10774,
+    "beats_both": true
+   }
+  },
+  "2024": {
+   "all": {
+    "winter": 9154.9,
+    "summer": 8034.9,
+    "pct": 13.9,
+    "extra": 101916,
+    "beats_both": true
+   },
+   "heart": {
+    "winter": 2044.1,
+    "summer": 1762.1,
+    "pct": 16.0,
+    "extra": 25660,
+    "beats_both": true
+   },
+   "cancer": {
+    "winter": 1718.1,
+    "summer": 1676.8,
+    "pct": 2.5,
+    "extra": 3765,
+    "beats_both": true
+   },
+   "flu_pneu": {
+    "winter": 196.1,
+    "summer": 98.6,
+    "pct": 99.0,
+    "extra": 8876,
+    "beats_both": true
+   },
+   "lung": {
+    "winter": 451.9,
+    "summer": 366.4,
+    "pct": 23.3,
+    "extra": 7778,
+    "beats_both": true
+   },
+   "stroke": {
+    "winter": 493.1,
+    "summer": 423.7,
+    "pct": 16.4,
+    "extra": 6322,
+    "beats_both": true
+   },
+   "alzheimer": {
+    "winter": 351.5,
+    "summer": 292.0,
+    "pct": 20.4,
+    "extra": 5414,
+    "beats_both": true
+   },
+   "diabetes": {
+    "winter": 288.3,
+    "summer": 242.6,
+    "pct": 18.8,
+    "extra": 4159,
+    "beats_both": true
+   },
+   "kidney": {
+    "winter": 166.4,
+    "summer": 141.2,
+    "pct": 17.9,
+    "extra": 2295,
+    "beats_both": true
+   },
+   "sepsis": {
+    "winter": 126.3,
+    "summer": 104.7,
+    "pct": 20.6,
+    "extra": 1961,
+    "beats_both": true
+   },
+   "accidents": {
+    "winter": 572.2,
+    "summer": 594.2,
+    "pct": -3.7,
+    "extra": -1999,
+    "beats_both": false
+   },
+   "suicide": {
+    "winter": 128.2,
+    "summer": 140.0,
+    "pct": -8.4,
+    "extra": -1069,
+    "beats_both": false
+   },
+   "covid": {
+    "winter": 185.8,
+    "summer": 68.6,
+    "pct": 170.8,
+    "extra": 10667,
+    "beats_both": true
+   }
+  },
+  "2025": {
+   "all": {
+    "winter": 9382.2,
+    "summer": 8023.2,
+    "pct": 16.9,
+    "extra": 122306,
+    "beats_both": true
+   },
+   "heart": {
+    "winter": 2124.6,
+    "summer": 1778.6,
+    "pct": 19.5,
+    "extra": 31143,
+    "beats_both": true
+   },
+   "cancer": {
+    "winter": 1754.0,
+    "summer": 1683.9,
+    "pct": 4.2,
+    "extra": 6306,
+    "beats_both": true
+   },
+   "flu_pneu": {
+    "winter": 262.9,
+    "summer": 98.9,
+    "pct": 165.8,
+    "extra": 14760,
+    "beats_both": true
+   },
+   "lung": {
+    "winter": 474.7,
+    "summer": 369.0,
+    "pct": 28.7,
+    "extra": 9518,
+    "beats_both": true
+   },
+   "stroke": {
+    "winter": 512.1,
+    "summer": 434.1,
+    "pct": 18.0,
+    "extra": 7020,
+    "beats_both": true
+   },
+   "alzheimer": {
+    "winter": 369.6,
+    "summer": 293.8,
+    "pct": 25.8,
+    "extra": 6823,
+    "beats_both": true
+   },
+   "diabetes": {
+    "winter": 298.7,
+    "summer": 242.0,
+    "pct": 23.4,
+    "extra": 5102,
+    "beats_both": true
+   },
+   "kidney": {
+    "winter": 173.1,
+    "summer": 141.6,
+    "pct": 22.2,
+    "extra": 2832,
+    "beats_both": true
+   },
+   "sepsis": {
+    "winter": 130.1,
+    "summer": 102.6,
+    "pct": 26.8,
+    "extra": 2472,
+    "beats_both": true
+   },
+   "accidents": {
+    "winter": 528.8,
+    "summer": 538.5,
+    "pct": -1.8,
+    "extra": -873,
+    "beats_both": false
+   },
+   "suicide": {
+    "winter": 127.9,
+    "summer": 140.0,
+    "pct": -8.7,
+    "extra": -1095,
+    "beats_both": false
+   },
+   "covid": {
+    "winter": 76.3,
+    "summer": 47.7,
+    "pct": 60.1,
+    "extra": 2579,
+    "beats_both": true
+   }
+  },
+  "2026": {
+   "all": {
+    "winter": 9041.4,
+    "summer": 8008.1,
+    "pct": 12.9,
+    "extra": 92999,
+    "beats_both": true
+   },
+   "heart": {
+    "winter": 2064.7,
+    "summer": 1789.3,
+    "pct": 15.4,
+    "extra": 24788,
+    "beats_both": true
+   },
+   "cancer": {
+    "winter": 1742.7,
+    "summer": 1689.4,
+    "pct": 3.2,
+    "extra": 4795,
+    "beats_both": true
+   },
+   "flu_pneu": {
+    "winter": 202.8,
+    "summer": 96.4,
+    "pct": 110.3,
+    "extra": 9575,
+    "beats_both": true
+   },
+   "lung": {
+    "winter": 440.6,
+    "summer": 364.8,
+    "pct": 20.8,
+    "extra": 6819,
+    "beats_both": true
+   },
+   "stroke": {
+    "winter": 510.9,
+    "summer": 446.7,
+    "pct": 14.4,
+    "extra": 5770,
+    "beats_both": true
+   },
+   "alzheimer": {
+    "winter": 356.0,
+    "summer": 295.6,
+    "pct": 20.4,
+    "extra": 5438,
+    "beats_both": true
+   },
+   "diabetes": {
+    "winter": 283.0,
+    "summer": 237.8,
+    "pct": 19.0,
+    "extra": 4063,
+    "beats_both": true
+   },
+   "kidney": {
+    "winter": 162.3,
+    "summer": 140.3,
+    "pct": 15.7,
+    "extra": 1986,
+    "beats_both": true
+   },
+   "sepsis": {
+    "winter": 119.9,
+    "summer": 100.2,
+    "pct": 19.6,
+    "extra": 1772,
+    "beats_both": true
+   },
+   "accidents": {
+    "winter": 497.3,
+    "summer": 315.7,
+    "pct": 57.5,
+    "extra": 16342,
+    "beats_both": false
+   },
+   "suicide": {
+    "winter": 125.8,
+    "summer": 85.1,
+    "pct": 47.7,
+    "extra": 3657,
+    "beats_both": false
+   },
+   "covid": {
+    "winter": 35.9,
+    "summer": 12.7,
+    "pct": 183.2,
+    "extra": 2093,
+    "beats_both": true
+   }
+  }
+ },
+ "mean_recent": {
+  "all": [
+   104787,
+   100.0
+  ],
+  "heart": [
+   26662,
+   25.4
+  ],
+  "cancer": [
+   4702,
+   4.5
+  ],
+  "flu_pneu": [
+   10519,
+   10.0
+  ],
+  "lung": [
+   8211,
+   7.8
+  ],
+  "stroke": [
+   5972,
+   5.7
+  ],
+  "alzheimer": [
+   5717,
+   5.5
+  ],
+  "diabetes": [
+   4388,
+   4.2
+  ],
+  "kidney": [
+   2282,
+   2.2
+  ],
+  "sepsis": [
+   2016,
+   1.9
+  ],
+  "accidents": [
+   3185,
+   3.0
+  ],
+  "suicide": [
+   208,
+   0.2
+  ],
+  "covid": [
+   6528,
+   6.2
+  ]
+ },
+ "flu_heart": {
+  "recent_r": 0.98,
+  "all9_r": 0.91,
+  "heart": [
+   25056,
+   25660,
+   31143,
+   24788
+  ],
+  "flu": [
+   8865,
+   8876,
+   14760,
+   9575
+  ],
+  "cancer_ratio": [
+   0.17,
+   0.16,
+   0.22,
+   0.21
+  ],
+  "deaths_2014_2025": 35979132
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "Dec-Mar vs Jun-Sep": {
+  "extra_all": 125601,
+  "heart_share": 28.9,
+  "flu_share": 10.1,
+  "pct": {
+   "all_cause": 14.5,
+   "diseases_of_heart": 18.5,
+   "malignant_neoplasms": 2.8
+  }
+ },
+ "Nov-Apr vs May-Oct": {
+  "extra_all": 141224,
+  "heart_share": 29.0,
+  "flu_share": 9.9,
+  "pct": {
+   "all_cause": 10.8,
+   "diseases_of_heart": 13.7,
+   "malignant_neoplasms": 2.0
+  }
+ },
+ "Jan-Feb vs Jul-Aug": {
+  "extra_all": 75514,
+  "heart_share": 28.2,
+  "flu_share": 10.9,
+  "pct": {
+   "all_cause": 18.0,
+   "diseases_of_heart": 22.3,
+   "malignant_neoplasms": 3.5
+  }
+ },
+ "exploratory_flu_vs_heart": {
+  "flu": [
+   12529,
+   4671,
+   8714,
+   17262,
+   6555
+  ],
+  "heart": [
+   33647,
+   21281,
+   28990,
+   34524,
+   23537
+  ],
+  "r": 0.94,
+  "slope": 1.11,
+  "heart_if_no_flu": 17403
+ }
+}

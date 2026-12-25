@@ -1,0 +1,1390 @@
+{
+ "year_totals": {
+  "2014": {
+   "all_cause": 2626418,
+   "diseases_of_heart": 614348,
+   "malignant_neoplasms": 591700,
+   "influenza_and_pneumonia": 55227
+  },
+  "2015": {
+   "all_cause": 2712630,
+   "diseases_of_heart": 633842,
+   "malignant_neoplasms": 595930,
+   "influenza_and_pneumonia": 57062
+  },
+  "2016": {
+   "all_cause": 2744248,
+   "diseases_of_heart": 635260,
+   "malignant_neoplasms": 598038,
+   "influenza_and_pneumonia": 51537
+  },
+  "2017": {
+   "all_cause": 2813503,
+   "diseases_of_heart": 647457,
+   "malignant_neoplasms": 599108,
+   "influenza_and_pneumonia": 55672
+  },
+  "2018": {
+   "all_cause": 2839205,
+   "diseases_of_heart": 655381,
+   "malignant_neoplasms": 599274,
+   "influenza_and_pneumonia": 59120
+  },
+  "2019": {
+   "all_cause": 2854838,
+   "diseases_of_heart": 659041,
+   "malignant_neoplasms": 599601,
+   "influenza_and_pneumonia": 49783
+  }
+ },
+ "winters": {
+  "2015": {
+   "all_cause": {
+    "winter": 8175.5,
+    "summer": 6872.8,
+    "pct": 19.0,
+    "extra": 117236,
+    "beats_both": true
+   },
+   "natural_cause": {
+    "winter": 7602.7,
+    "summer": 6282.0,
+    "pct": 21.0,
+    "extra": 118868,
+    "beats_both": true
+   },
+   "diseases_of_heart": {
+    "winter": 1950.6,
+    "summer": 1576.8,
+    "pct": 23.7,
+    "extra": 33647,
+    "beats_both": true
+   },
+   "malignant_neoplasms": {
+    "winter": 1663.1,
+    "summer": 1604.6,
+    "pct": 3.6,
+    "extra": 5264,
+    "beats_both": true
+   },
+   "cerebrovascular_diseases": {
+    "winter": 420.9,
+    "summer": 347.1,
+    "pct": 21.3,
+    "extra": 6644,
+    "beats_both": true
+   },
+   "chronic_lower_respiratory": {
+    "winter": 502.3,
+    "summer": 365.6,
+    "pct": 37.4,
+    "extra": 12300,
+    "beats_both": true
+   },
+   "alzheimer_disease": {
+    "winter": 347.7,
+    "summer": 247.5,
+    "pct": 40.5,
+    "extra": 9019,
+    "beats_both": true
+   },
+   "influenza_and_pneumonia": {
+    "winter": 253.9,
+    "summer": 114.7,
+    "pct": 121.4,
+    "extra": 12529,
+    "beats_both": true
+   },
+   "other_diseases_of_respiratory": {
+    "winter": 116.9,
+    "summer": 92.5,
+    "pct": 26.4,
+    "extra": 2201,
+    "beats_both": true
+   },
+   "diabetes_mellitus": {
+    "winter": 244.7,
+    "summer": 196.8,
+    "pct": 24.3,
+    "extra": 4311,
+    "beats_both": true
+   },
+   "nephritis": {
+    "winter": 154.1,
+    "summer": 123.4,
+    "pct": 24.8,
+    "extra": 2757,
+    "beats_both": true
+   },
+   "septicemia": {
+    "winter": 128.3,
+    "summer": 100.0,
+    "pct": 28.4,
+    "extra": 2553,
+    "beats_both": true
+   },
+   "accidents_unintentional": {
+    "winter": 392.5,
+    "summer": 395.6,
+    "pct": -0.8,
+    "extra": -285,
+    "beats_both": false
+   },
+   "intentional_self_harm_suicide": {
+    "winter": 113.6,
+    "summer": 123.7,
+    "pct": -8.1,
+    "extra": -903,
+    "beats_both": false
+   },
+   "symptoms_signs_and_abnormal": {
+    "winter": 99.9,
+    "summer": 81.1,
+    "pct": 23.3,
+    "extra": 1697,
+    "beats_both": true
+   },
+   "covid_19_underlying_cause": {
+    "winter": 0.0,
+    "summer": 0.0,
+    "pct": null,
+    "extra": 0,
+    "beats_both": false
+   }
+  },
+  "2016": {
+   "all_cause": {
+    "winter": 7797.6,
+    "summer": 7039.0,
+    "pct": 10.8,
+    "extra": 69027,
+    "beats_both": true
+   },
+   "natural_cause": {
+    "winter": 7199.3,
+    "summer": 6400.9,
+    "pct": 12.5,
+    "extra": 72659,
+    "beats_both": true
+   },
+   "diseases_of_heart": {
+    "winter": 1845.3,
+    "summer": 1611.4,
+    "pct": 14.5,
+    "extra": 21281,
+    "beats_both": true
+   },
+   "malignant_neoplasms": {
+    "winter": 1654.8,
+    "summer": 1610.5,
+    "pct": 2.7,
+    "extra": 4026,
+    "beats_both": true
+   },
+   "cerebrovascular_diseases": {
+    "winter": 407.2,
+    "summer": 360.8,
+    "pct": 12.9,
+    "extra": 4219,
+    "beats_both": true
+   },
+   "chronic_lower_respiratory": {
+    "winter": 456.2,
+    "summer": 375.2,
+    "pct": 21.6,
+    "extra": 7368,
+    "beats_both": true
+   },
+   "alzheimer_disease": {
+    "winter": 334.6,
+    "summer": 280.1,
+    "pct": 19.5,
+    "extra": 4967,
+    "beats_both": true
+   },
+   "influenza_and_pneumonia": {
+    "winter": 163.8,
+    "summer": 112.5,
+    "pct": 45.6,
+    "extra": 4671,
+    "beats_both": true
+   },
+   "other_diseases_of_respiratory": {
+    "winter": 113.5,
+    "summer": 96.6,
+    "pct": 17.4,
+    "extra": 1530,
+    "beats_both": true
+   },
+   "diabetes_mellitus": {
+    "winter": 231.9,
+    "summer": 201.4,
+    "pct": 15.2,
+    "extra": 2777,
+    "beats_both": true
+   },
+   "nephritis": {
+    "winter": 146.3,
+    "summer": 126.7,
+    "pct": 15.5,
+    "extra": 1787,
+    "beats_both": true
+   },
+   "septicemia": {
+    "winter": 118.9,
+    "summer": 101.9,
+    "pct": 16.7,
+    "extra": 1546,
+    "beats_both": true
+   },
+   "accidents_unintentional": {
+    "winter": 410.9,
+    "summer": 430.9,
+    "pct": -4.6,
+    "extra": -1820,
+    "beats_both": false
+   },
+   "intentional_self_harm_suicide": {
+    "winter": 116.9,
+    "summer": 127.4,
+    "pct": -8.3,
+    "extra": -960,
+    "beats_both": false
+   },
+   "symptoms_signs_and_abnormal": {
+    "winter": 93.6,
+    "summer": 84.6,
+    "pct": 10.7,
+    "extra": 822,
+    "beats_both": true
+   },
+   "covid_19_underlying_cause": {
+    "winter": 0.0,
+    "summer": 0.0,
+    "pct": null,
+    "extra": 0,
+    "beats_both": false
+   }
+  },
+  "2017": {
+   "all_cause": {
+    "winter": 8287.3,
+    "summer": 7148.6,
+    "pct": 15.9,
+    "extra": 102486,
+    "beats_both": true
+   },
+   "natural_cause": {
+    "winter": 7621.8,
+    "summer": 6471.3,
+    "pct": 17.8,
+    "extra": 103548,
+    "beats_both": true
+   },
+   "diseases_of_heart": {
+    "winter": 1946.3,
+    "summer": 1624.2,
+    "pct": 19.8,
+    "extra": 28990,
+    "beats_both": true
+   },
+   "malignant_neoplasms": {
+    "winter": 1667.5,
+    "summer": 1615.2,
+    "pct": 3.2,
+    "extra": 4710,
+    "beats_both": true
+   },
+   "cerebrovascular_diseases": {
+    "winter": 432.1,
+    "summer": 366.7,
+    "pct": 17.8,
+    "extra": 5883,
+    "beats_both": true
+   },
+   "chronic_lower_respiratory": {
+    "winter": 507.6,
+    "summer": 379.4,
+    "pct": 33.8,
+    "extra": 11541,
+    "beats_both": true
+   },
+   "alzheimer_disease": {
+    "winter": 373.4,
+    "summer": 293.4,
+    "pct": 27.3,
+    "extra": 7199,
+    "beats_both": true
+   },
+   "influenza_and_pneumonia": {
+    "winter": 206.3,
+    "summer": 109.4,
+    "pct": 88.5,
+    "extra": 8714,
+    "beats_both": true
+   },
+   "other_diseases_of_respiratory": {
+    "winter": 125.4,
+    "summer": 100.3,
+    "pct": 24.9,
+    "extra": 2253,
+    "beats_both": true
+   },
+   "diabetes_mellitus": {
+    "winter": 248.5,
+    "summer": 205.2,
+    "pct": 21.1,
+    "extra": 3894,
+    "beats_both": true
+   },
+   "nephritis": {
+    "winter": 151.2,
+    "summer": 125.5,
+    "pct": 20.5,
+    "extra": 2314,
+    "beats_both": true
+   },
+   "septicemia": {
+    "winter": 125.7,
+    "summer": 100.5,
+    "pct": 25.1,
+    "extra": 2268,
+    "beats_both": true
+   },
+   "accidents_unintentional": {
+    "winter": 465.3,
+    "summer": 460.5,
+    "pct": 1.0,
+    "extra": 432,
+    "beats_both": false
+   },
+   "intentional_self_harm_suicide": {
+    "winter": 116.5,
+    "summer": 132.3,
+    "pct": -11.9,
+    "extra": -1416,
+    "beats_both": false
+   },
+   "symptoms_signs_and_abnormal": {
+    "winter": 98.1,
+    "summer": 85.3,
+    "pct": 15.1,
+    "extra": 1156,
+    "beats_both": true
+   },
+   "covid_19_underlying_cause": {
+    "winter": 0.0,
+    "summer": 0.0,
+    "pct": null,
+    "extra": 0,
+    "beats_both": false
+   }
+  },
+  "2018": {
+   "all_cause": {
+    "winter": 8693.3,
+    "summer": 7240.0,
+    "pct": 20.1,
+    "extra": 130802,
+    "beats_both": true
+   },
+   "natural_cause": {
+    "winter": 8018.9,
+    "summer": 6546.2,
+    "pct": 22.5,
+    "extra": 132544,
+    "beats_both": true
+   },
+   "diseases_of_heart": {
+    "winter": 2028.9,
+    "summer": 1645.3,
+    "pct": 23.3,
+    "extra": 34524,
+    "beats_both": true
+   },
+   "malignant_neoplasms": {
+    "winter": 1681.4,
+    "summer": 1619.7,
+    "pct": 3.8,
+    "extra": 5552,
+    "beats_both": true
+   },
+   "cerebrovascular_diseases": {
+    "winter": 450.8,
+    "summer": 374.5,
+    "pct": 20.4,
+    "extra": 6860,
+    "beats_both": true
+   },
+   "chronic_lower_respiratory": {
+    "winter": 531.7,
+    "summer": 381.6,
+    "pct": 39.3,
+    "extra": 13503,
+    "beats_both": true
+   },
+   "alzheimer_disease": {
+    "winter": 397.6,
+    "summer": 296.4,
+    "pct": 34.2,
+    "extra": 9110,
+    "beats_both": true
+   },
+   "influenza_and_pneumonia": {
+    "winter": 297.5,
+    "summer": 105.7,
+    "pct": 181.5,
+    "extra": 17262,
+    "beats_both": true
+   },
+   "other_diseases_of_respiratory": {
+    "winter": 136.6,
+    "summer": 105.6,
+    "pct": 29.4,
+    "extra": 2798,
+    "beats_both": true
+   },
+   "diabetes_mellitus": {
+    "winter": 263.2,
+    "summer": 211.4,
+    "pct": 24.5,
+    "extra": 4657,
+    "beats_both": true
+   },
+   "nephritis": {
+    "winter": 160.8,
+    "summer": 126.7,
+    "pct": 26.9,
+    "extra": 3067,
+    "beats_both": true
+   },
+   "septicemia": {
+    "winter": 133.6,
+    "summer": 99.9,
+    "pct": 33.6,
+    "extra": 3026,
+    "beats_both": true
+   },
+   "accidents_unintentional": {
+    "winter": 468.5,
+    "summer": 470.1,
+    "pct": -0.4,
+    "extra": -148,
+    "beats_both": false
+   },
+   "intentional_self_harm_suicide": {
+    "winter": 124.3,
+    "summer": 139.0,
+    "pct": -10.5,
+    "extra": -1316,
+    "beats_both": false
+   },
+   "symptoms_signs_and_abnormal": {
+    "winter": 100.2,
+    "summer": 83.8,
+    "pct": 19.5,
+    "extra": 1472,
+    "beats_both": true
+   },
+   "covid_19_underlying_cause": {
+    "winter": 0.0,
+    "summer": 0.0,
+    "pct": null,
+    "extra": 0,
+    "beats_both": false
+   }
+  },
+  "2019": {
+   "all_cause": {
+    "winter": 8219.4,
+    "summer": 7344.5,
+    "pct": 11.9,
+    "extra": 78748,
+    "beats_both": true
+   },
+   "natural_cause": {
+    "winter": 7560.9,
+    "summer": 6641.5,
+    "pct": 13.8,
+    "extra": 82739,
+    "beats_both": true
+   },
+   "diseases_of_heart": {
+    "winter": 1934.7,
+    "summer": 1673.2,
+    "pct": 15.6,
+    "extra": 23537,
+    "beats_both": true
+   },
+   "malignant_neoplasms": {
+    "winter": 1671.6,
+    "summer": 1619.5,
+    "pct": 3.2,
+    "extra": 4697,
+    "beats_both": true
+   },
+   "cerebrovascular_diseases": {
+    "winter": 429.8,
+    "summer": 380.3,
+    "pct": 13.0,
+    "extra": 4452,
+    "beats_both": true
+   },
+   "chronic_lower_respiratory": {
+    "winter": 479.2,
+    "summer": 385.5,
+    "pct": 24.3,
+    "extra": 8430,
+    "beats_both": true
+   },
+   "alzheimer_disease": {
+    "winter": 355.7,
+    "summer": 301.4,
+    "pct": 18.0,
+    "extra": 4885,
+    "beats_both": true
+   },
+   "influenza_and_pneumonia": {
+    "winter": 175.1,
+    "summer": 102.3,
+    "pct": 71.2,
+    "extra": 6555,
+    "beats_both": true
+   },
+   "other_diseases_of_respiratory": {
+    "winter": 129.5,
+    "summer": 109.3,
+    "pct": 18.5,
+    "extra": 1822,
+    "beats_both": true
+   },
+   "diabetes_mellitus": {
+    "winter": 259.6,
+    "summer": 217.9,
+    "pct": 19.1,
+    "extra": 3754,
+    "beats_both": true
+   },
+   "nephritis": {
+    "winter": 151.7,
+    "summer": 130.5,
+    "pct": 16.3,
+    "extra": 1911,
+    "beats_both": true
+   },
+   "septicemia": {
+    "winter": 116.2,
+    "summer": 98.0,
+    "pct": 18.5,
+    "extra": 1634,
+    "beats_both": true
+   },
+   "accidents_unintentional": {
+    "winter": 452.6,
+    "summer": 478.9,
+    "pct": -5.5,
+    "extra": -2366,
+    "beats_both": false
+   },
+   "intentional_self_harm_suicide": {
+    "winter": 123.4,
+    "summer": 138.4,
+    "pct": -10.8,
+    "extra": -1345,
+    "beats_both": false
+   },
+   "symptoms_signs_and_abnormal": {
+    "winter": 92.1,
+    "summer": 84.9,
+    "pct": 8.6,
+    "extra": 654,
+    "beats_both": true
+   },
+   "covid_19_underlying_cause": {
+    "winter": 0.0,
+    "summer": 0.0,
+    "pct": null,
+    "extra": 0,
+    "beats_both": false
+   }
+  },
+  "2020": {
+   "all_cause": {
+    "winter": 8413.4,
+    "summer": 8090.6,
+    "pct": 4.0,
+    "extra": 29381,
+    "beats_both": false
+   },
+   "natural_cause": {
+    "winter": 7710.9,
+    "summer": 7312.5,
+    "pct": 5.4,
+    "extra": 36254,
+    "beats_both": false
+   },
+   "diseases_of_heart": {
+    "winter": 1949.6,
+    "summer": 1752.1,
+    "pct": 11.3,
+    "extra": 17968,
+    "beats_both": true
+   },
+   "malignant_neoplasms": {
+    "winter": 1673.4,
+    "summer": 1624.9,
+    "pct": 3.0,
+    "extra": 4411,
+    "beats_both": true
+   },
+   "cerebrovascular_diseases": {
+    "winter": 446.3,
+    "summer": 400.4,
+    "pct": 11.5,
+    "extra": 4177,
+    "beats_both": true
+   },
+   "chronic_lower_respiratory": {
+    "winter": 484.7,
+    "summer": 379.3,
+    "pct": 27.8,
+    "extra": 9589,
+    "beats_both": true
+   },
+   "alzheimer_disease": {
+    "winter": 363.5,
+    "summer": 326.8,
+    "pct": 11.2,
+    "extra": 3337,
+    "beats_both": true
+   },
+   "influenza_and_pneumonia": {
+    "winter": 193.2,
+    "summer": 103.4,
+    "pct": 86.9,
+    "extra": 8173,
+    "beats_both": true
+   },
+   "other_diseases_of_respiratory": {
+    "winter": 138.3,
+    "summer": 109.3,
+    "pct": 26.5,
+    "extra": 2638,
+    "beats_both": true
+   },
+   "diabetes_mellitus": {
+    "winter": 264.7,
+    "summer": 244.4,
+    "pct": 8.3,
+    "extra": 1848,
+    "beats_both": false
+   },
+   "nephritis": {
+    "winter": 154.6,
+    "summer": 133.6,
+    "pct": 15.8,
+    "extra": 1915,
+    "beats_both": true
+   },
+   "septicemia": {
+    "winter": 116.4,
+    "summer": 99.0,
+    "pct": 17.5,
+    "extra": 1582,
+    "beats_both": true
+   },
+   "accidents_unintentional": {
+    "winter": 490.6,
+    "summer": 545.4,
+    "pct": -10.0,
+    "extra": -4982,
+    "beats_both": false
+   },
+   "intentional_self_harm_suicide": {
+    "winter": 125.4,
+    "summer": 134.0,
+    "pct": -6.4,
+    "extra": -776,
+    "beats_both": false
+   },
+   "symptoms_signs_and_abnormal": {
+    "winter": 94.8,
+    "summer": 86.8,
+    "pct": 9.2,
+    "extra": 724,
+    "beats_both": true
+   },
+   "covid_19_underlying_cause": {
+    "winter": 0.3,
+    "summer": 386.6,
+    "pct": -99.9,
+    "extra": -35158,
+    "beats_both": false
+   }
+  },
+  "2021": {
+   "all_cause": {
+    "winter": 11371.1,
+    "summer": 8771.8,
+    "pct": 29.6,
+    "extra": 233942,
+    "beats_both": true
+   },
+   "natural_cause": {
+    "winter": 10560.2,
+    "summer": 7901.7,
+    "pct": 33.6,
+    "extra": 239263,
+    "beats_both": true
+   },
+   "diseases_of_heart": {
+    "winter": 2076.8,
+    "summer": 1817.8,
+    "pct": 14.2,
+    "extra": 23308,
+    "beats_both": true
+   },
+   "malignant_neoplasms": {
+    "winter": 1662.1,
+    "summer": 1645.1,
+    "pct": 1.0,
+    "extra": 1538,
+    "beats_both": true
+   },
+   "cerebrovascular_diseases": {
+    "winter": 483.6,
+    "summer": 420.0,
+    "pct": 15.1,
+    "extra": 5724,
+    "beats_both": true
+   },
+   "chronic_lower_respiratory": {
+    "winter": 407.5,
+    "summer": 376.4,
+    "pct": 8.3,
+    "extra": 2797,
+    "beats_both": true
+   },
+   "alzheimer_disease": {
+    "winter": 399.4,
+    "summer": 323.6,
+    "pct": 23.4,
+    "extra": 6826,
+    "beats_both": true
+   },
+   "influenza_and_pneumonia": {
+    "winter": 132.3,
+    "summer": 103.2,
+    "pct": 28.2,
+    "extra": 2618,
+    "beats_both": true
+   },
+   "other_diseases_of_respiratory": {
+    "winter": 131.1,
+    "summer": 114.9,
+    "pct": 14.0,
+    "extra": 1451,
+    "beats_both": true
+   },
+   "diabetes_mellitus": {
+    "winter": 322.9,
+    "summer": 265.8,
+    "pct": 21.5,
+    "extra": 5140,
+    "beats_both": true
+   },
+   "nephritis": {
+    "winter": 159.7,
+    "summer": 137.7,
+    "pct": 16.0,
+    "extra": 1987,
+    "beats_both": true
+   },
+   "septicemia": {
+    "winter": 120.4,
+    "summer": 105.5,
+    "pct": 14.1,
+    "extra": 1337,
+    "beats_both": true
+   },
+   "accidents_unintentional": {
+    "winter": 583.9,
+    "summer": 624.2,
+    "pct": -6.5,
+    "extra": -3632,
+    "beats_both": false
+   },
+   "intentional_self_harm_suicide": {
+    "winter": 122.7,
+    "summer": 134.5,
+    "pct": -8.8,
+    "extra": -1067,
+    "beats_both": false
+   },
+   "symptoms_signs_and_abnormal": {
+    "winter": 95.6,
+    "summer": 91.8,
+    "pct": 4.2,
+    "extra": 345,
+    "beats_both": true
+   },
+   "covid_19_underlying_cause": {
+    "winter": 2543.4,
+    "summer": 722.3,
+    "pct": 252.1,
+    "extra": 163899,
+    "beats_both": true
+   }
+  },
+  "2022": {
+   "all_cause": {
+    "winter": 10903.4,
+    "summer": 8570.9,
+    "pct": 27.2,
+    "extra": 209922,
+    "beats_both": true
+   },
+   "natural_cause": {
+    "winter": 10046.0,
+    "summer": 7680.3,
+    "pct": 30.8,
+    "extra": 212919,
+    "beats_both": true
+   },
+   "diseases_of_heart": {
+    "winter": 2161.6,
+    "summer": 1816.2,
+    "pct": 19.0,
+    "extra": 31089,
+    "beats_both": true
+   },
+   "malignant_neoplasms": {
+    "winter": 1690.3,
+    "summer": 1657.2,
+    "pct": 2.0,
+    "extra": 2981,
+    "beats_both": true
+   },
+   "cerebrovascular_diseases": {
+    "winter": 501.1,
+    "summer": 424.3,
+    "pct": 18.1,
+    "extra": 6912,
+    "beats_both": true
+   },
+   "chronic_lower_respiratory": {
+    "winter": 444.3,
+    "summer": 375.2,
+    "pct": 18.4,
+    "extra": 6215,
+    "beats_both": true
+   },
+   "alzheimer_disease": {
+    "winter": 378.8,
+    "summer": 301.5,
+    "pct": 25.6,
+    "extra": 6958,
+    "beats_both": true
+   },
+   "influenza_and_pneumonia": {
+    "winter": 146.8,
+    "summer": 100.6,
+    "pct": 46.0,
+    "extra": 4163,
+    "beats_both": true
+   },
+   "other_diseases_of_respiratory": {
+    "winter": 140.4,
+    "summer": 122.5,
+    "pct": 14.6,
+    "extra": 1613,
+    "beats_both": true
+   },
+   "diabetes_mellitus": {
+    "winter": 323.2,
+    "summer": 259.3,
+    "pct": 24.6,
+    "extra": 5748,
+    "beats_both": true
+   },
+   "nephritis": {
+    "winter": 177.0,
+    "summer": 143.4,
+    "pct": 23.4,
+    "extra": 3023,
+    "beats_both": true
+   },
+   "septicemia": {
+    "winter": 124.7,
+    "summer": 108.5,
+    "pct": 14.9,
+    "extra": 1455,
+    "beats_both": true
+   },
+   "accidents_unintentional": {
+    "winter": 625.3,
+    "summer": 645.6,
+    "pct": -3.2,
+    "extra": -1832,
+    "beats_both": false
+   },
+   "intentional_self_harm_suicide": {
+    "winter": 132.0,
+    "summer": 138.9,
+    "pct": -5.0,
+    "extra": -623,
+    "beats_both": false
+   },
+   "symptoms_signs_and_abnormal": {
+    "winter": 105.7,
+    "summer": 93.2,
+    "pct": 13.5,
+    "extra": 1128,
+    "beats_both": true
+   },
+   "covid_19_underlying_cause": {
+    "winter": 1723.5,
+    "summer": 469.0,
+    "pct": 267.5,
+    "extra": 112902,
+    "beats_both": true
+   }
+  },
+  "2023": {
+   "all_cause": {
+    "winter": 9330.3,
+    "summer": 8113.2,
+    "pct": 15.0,
+    "extra": 109537,
+    "beats_both": true
+   },
+   "natural_cause": {
+    "winter": 8489.9,
+    "summer": 7361.8,
+    "pct": 15.3,
+    "extra": 101531,
+    "beats_both": true
+   },
+   "diseases_of_heart": {
+    "winter": 2061.4,
+    "summer": 1744.5,
+    "pct": 18.2,
+    "extra": 28527,
+    "beats_both": true
+   },
+   "malignant_neoplasms": {
+    "winter": 1705.6,
+    "summer": 1652.6,
+    "pct": 3.2,
+    "extra": 4773,
+    "beats_both": true
+   },
+   "cerebrovascular_diseases": {
+    "winter": 475.8,
+    "summer": 419.8,
+    "pct": 13.3,
+    "extra": 5038,
+    "beats_both": true
+   },
+   "chronic_lower_respiratory": {
+    "winter": 462.3,
+    "summer": 362.4,
+    "pct": 27.6,
+    "extra": 8996,
+    "beats_both": true
+   },
+   "alzheimer_disease": {
+    "winter": 352.4,
+    "summer": 293.7,
+    "pct": 20.0,
+    "extra": 5281,
+    "beats_both": true
+   },
+   "influenza_and_pneumonia": {
+    "winter": 196.3,
+    "summer": 97.2,
+    "pct": 102.0,
+    "extra": 8919,
+    "beats_both": true
+   },
+   "other_diseases_of_respiratory": {
+    "winter": 150.7,
+    "summer": 124.6,
+    "pct": 20.9,
+    "extra": 2349,
+    "beats_both": true
+   },
+   "diabetes_mellitus": {
+    "winter": 294.7,
+    "summer": 243.5,
+    "pct": 21.0,
+    "extra": 4611,
+    "beats_both": true
+   },
+   "nephritis": {
+    "winter": 166.5,
+    "summer": 143.0,
+    "pct": 16.4,
+    "extra": 2113,
+    "beats_both": true
+   },
+   "septicemia": {
+    "winter": 128.2,
+    "summer": 106.5,
+    "pct": 20.3,
+    "extra": 1946,
+    "beats_both": true
+   },
+   "accidents_unintentional": {
+    "winter": 621.0,
+    "summer": 322.3,
+    "pct": 92.7,
+    "extra": 26880,
+    "beats_both": false
+   },
+   "intentional_self_harm_suicide": {
+    "winter": 132.6,
+    "summer": 70.8,
+    "pct": 87.3,
+    "extra": 5562,
+    "beats_both": false
+   },
+   "symptoms_signs_and_abnormal": {
+    "winter": 119.2,
+    "summer": 228.2,
+    "pct": -47.8,
+    "extra": -9812,
+    "beats_both": false
+   },
+   "covid_19_underlying_cause": {
+    "winter": 284.1,
+    "summer": 163.7,
+    "pct": 73.6,
+    "extra": 10839,
+    "beats_both": true
+   }
+  }
+ },
+ "pre_covid": {
+  "all_cause": {
+   "extra_per_winter": 99660,
+   "share": 100.0,
+   "pct_mean": 15.5
+  },
+  "natural_cause": {
+   "extra_per_winter": 102072,
+   "share": 102.4,
+   "pct_mean": 17.5
+  },
+  "diseases_of_heart": {
+   "extra_per_winter": 28396,
+   "share": 28.5,
+   "pct_mean": 19.4
+  },
+  "malignant_neoplasms": {
+   "extra_per_winter": 4850,
+   "share": 4.9,
+   "pct_mean": 3.3
+  },
+  "cerebrovascular_diseases": {
+   "extra_per_winter": 5612,
+   "share": 5.6,
+   "pct_mean": 17.1
+  },
+  "chronic_lower_respiratory": {
+   "extra_per_winter": 10628,
+   "share": 10.7,
+   "pct_mean": 31.3
+  },
+  "alzheimer_disease": {
+   "extra_per_winter": 7036,
+   "share": 7.1,
+   "pct_mean": 27.9
+  },
+  "influenza_and_pneumonia": {
+   "extra_per_winter": 9946,
+   "share": 10.0,
+   "pct_mean": 101.6
+  },
+  "other_diseases_of_respiratory": {
+   "extra_per_winter": 2121,
+   "share": 2.1,
+   "pct_mean": 23.3
+  },
+  "diabetes_mellitus": {
+   "extra_per_winter": 3879,
+   "share": 3.9,
+   "pct_mean": 20.8
+  },
+  "nephritis": {
+   "extra_per_winter": 2367,
+   "share": 2.4,
+   "pct_mean": 20.8
+  },
+  "septicemia": {
+   "extra_per_winter": 2205,
+   "share": 2.2,
+   "pct_mean": 24.5
+  },
+  "accidents_unintentional": {
+   "extra_per_winter": -837,
+   "share": -0.8,
+   "pct_mean": -2.1
+  },
+  "intentional_self_harm_suicide": {
+   "extra_per_winter": -1188,
+   "share": -1.2,
+   "pct_mean": -9.9
+  },
+  "symptoms_signs_and_abnormal": {
+   "extra_per_winter": 1160,
+   "share": 1.2,
+   "pct_mean": 15.4
+  },
+  "covid_19_underlying_cause": {
+   "extra_per_winter": 0,
+   "share": 0.0,
+   "pct_mean": 0.0
+  }
+ },
+ "month_per_day_2014_19": {
+  "all_cause": [
+   8396.2,
+   8122.4,
+   7908.3,
+   7597.0,
+   7313.6,
+   7185.4,
+   7108.6,
+   7073.9,
+   7173.1,
+   7383.3,
+   7620.6,
+   8012.1
+  ],
+  "diseases_of_heart": [
+   1982.9,
+   1916.6,
+   1858.5,
+   1772.9,
+   1699.8,
+   1651.5,
+   1623.2,
+   1600.3,
+   1622.1,
+   1686.2,
+   1768.0,
+   1886.9
+  ],
+  "malignant_neoplasms": [
+   1679.5,
+   1655.4,
+   1646.9,
+   1622.0,
+   1608.5,
+   1606.4,
+   1610.4,
+   1622.3,
+   1626.7,
+   1649.8,
+   1646.9,
+   1653.2
+  ],
+  "influenza_and_pneumonia": [
+   258.3,
+   224.2,
+   192.9,
+   158.3,
+   126.2,
+   115.3,
+   107.6,
+   103.7,
+   107.3,
+   116.5,
+   124.5,
+   167.7
+  ]
+ },
+ "recent": {
+  "2021": {
+   "all_cause": {
+    "winter": 11371.1,
+    "summer": 8771.8,
+    "pct": 29.6,
+    "extra": 233942,
+    "beats_both": true
+   },
+   "flu": {
+    "winter": 4.3,
+    "summer": 1.4,
+    "pct": 204.3,
+    "extra": 262,
+    "beats_both": true
+   },
+   "pneumonia": {
+    "winter": 1898.3,
+    "summer": 812.8,
+    "pct": 133.6,
+    "extra": 97697,
+    "beats_both": true
+   },
+   "covid": {
+    "winter": 2803.5,
+    "summer": 799.7,
+    "pct": 250.6,
+    "extra": 180339,
+    "beats_both": true
+   }
+  },
+  "2022": {
+   "all_cause": {
+    "winter": 10905.2,
+    "summer": 8571.0,
+    "pct": 27.2,
+    "extra": 210076,
+    "beats_both": true
+   },
+   "flu": {
+    "winter": 14.2,
+    "summer": 3.1,
+    "pct": 355.4,
+    "extra": 994,
+    "beats_both": true
+   },
+   "pneumonia": {
+    "winter": 1550.5,
+    "summer": 673.7,
+    "pct": 130.1,
+    "extra": 78911,
+    "beats_both": true
+   },
+   "covid": {
+    "winter": 1999.8,
+    "summer": 571.5,
+    "pct": 249.9,
+    "extra": 128542,
+    "beats_both": true
+   }
+  },
+  "2023": {
+   "all_cause": {
+    "winter": 9337.4,
+    "summer": 8205.3,
+    "pct": 13.8,
+    "extra": 101891,
+    "beats_both": true
+   },
+   "flu": {
+    "winter": 79.3,
+    "summer": 4.1,
+    "pct": 1823.9,
+    "extra": 6762,
+    "beats_both": true
+   },
+   "pneumonia": {
+    "winter": 685.7,
+    "summer": 475.4,
+    "pct": 44.2,
+    "extra": 18920,
+    "beats_both": true
+   },
+   "covid": {
+    "winter": 425.8,
+    "summer": 250.6,
+    "pct": 69.9,
+    "extra": 15768,
+    "beats_both": true
+   }
+  },
+  "2024": {
+   "all_cause": {
+    "winter": 9184.4,
+    "summer": 8063.1,
+    "pct": 13.9,
+    "extra": 102035,
+    "beats_both": true
+   },
+   "flu": {
+    "winter": 76.8,
+    "summer": 4.2,
+    "pct": 1724.5,
+    "extra": 6610,
+    "beats_both": true
+   },
+   "pneumonia": {
+    "winter": 641.9,
+    "summer": 437.2,
+    "pct": 46.8,
+    "extra": 18626,
+    "beats_both": true
+   },
+   "covid": {
+    "winter": 274.1,
+    "summer": 103.9,
+    "pct": 163.9,
+    "extra": 15490,
+    "beats_both": true
+   }
+  },
+  "2025": {
+   "all_cause": {
+    "winter": 9409.6,
+    "summer": 8048.9,
+    "pct": 16.9,
+    "extra": 122466,
+    "beats_both": true
+   },
+   "flu": {
+    "winter": 146.7,
+    "summer": 4.5,
+    "pct": 3183.8,
+    "extra": 12801,
+    "beats_both": true
+   },
+   "pneumonia": {
+    "winter": 623.0,
+    "summer": 434.7,
+    "pct": 43.3,
+    "extra": 16943,
+    "beats_both": true
+   },
+   "covid": {
+    "winter": 113.1,
+    "summer": 70.6,
+    "pct": 60.2,
+    "extra": 3825,
+    "beats_both": true
+   }
+  },
+  "2026": {
+   "all_cause": {
+    "winter": 9066.8,
+    "summer": 8031.7,
+    "pct": 12.9,
+    "extra": 93161,
+    "beats_both": true
+   },
+   "flu": {
+    "winter": 95.1,
+    "summer": 3.4,
+    "pct": 2686.7,
+    "extra": 8253,
+    "beats_both": true
+   },
+   "pneumonia": {
+    "winter": 551.6,
+    "summer": 414.2,
+    "pct": 33.2,
+    "extra": 12363,
+    "beats_both": true
+   },
+   "covid": {
+    "winter": 52.8,
+    "summer": 19.5,
+    "pct": 170.1,
+    "extra": 2992,
+    "beats_both": true
+   }
+  }
+ }
+}
